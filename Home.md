@@ -29,3 +29,10 @@ There are two tarballs containing the FITS images and metadata file correspondin
 5. ID_radio.png : the radio image centred on the radio subject.
 
 In addition you will find a file labelled FIELD-input_cat_11JAN2014_metadata.txt . This file contains all the information on the files sent through to be placed on Radio Galaxy Zoo.  The final column in this file is the background level in the radio FITS image that was used to calculate the contours.
+
+### ATLAS classifications
+
+The ATLAS classifications for a set of radio subjects was completed by astronomers (CDFS: [Norris et al. (2006)](http://adsabs.harvard.edu/abs/2006AJ....132.2409N) and  ELAIS S1: [Middelberg et al. (2008)](http://adsabs.harvard.edu/abs/2008AJ....135.1276M)).  The catalogues for these identifications are found here:
+
+* [CDFS catalogue](http://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/132/2409)
+* [ELAIS S1 catalogue](http://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/135/1276)
