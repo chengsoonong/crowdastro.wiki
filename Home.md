@@ -36,3 +36,7 @@ The ATLAS classifications for a set of radio subjects was completed by astronome
 
 * [CDFS catalogue](http://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/132/2409)
 * [ELAIS S1 catalogue](http://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/135/1276)
+
+### Infrared Catalgoue
+
+The infrared data for ATLAS comes from SWIRE.  The catalogues are found here: [http://swire.ipac.caltech.edu/swire/astronomers/data_access.html](http://swire.ipac.caltech.edu/swire/astronomers/data_access.html)
