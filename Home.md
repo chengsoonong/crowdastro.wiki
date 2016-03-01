@@ -15,3 +15,17 @@ A detailed description of the ATLAS survey can be found in [Franzen et al. (2015
 (12) Sp: peak flux of the radio subject - or the island
 
 In the ID column you will see that there may be some names with a C# after them (i.e., EI0011C1 and EI0011C2).  These have been classified by astronomers to be components of one radio subject with one host galaxy.
+
+There are two tarballs containing the FITS images and metadata file corresponding to these images.  The are labelled cdfs_11JAN2014_2x2_5x5.tgz and elais_11JAN2014_2x2_5x5.tgz .  The files are split into two directories 2x2 and 5x5.  These contain the images for a 2x2 arcminute postage stamp and 5x5 arcminute postage stamp.  In these directories you will find 5 files for each radio subject:
+
+1. ID_heatmap.png :  background heatmap image (infrared image) centred on the radio subject.
+
+2. ID_heatmap+contours.png : the image you see on radio galaxy zoo with the radio contours overlaid centred on the radio subject.
+
+3. ID_ir.fits : the background FITS image file (infrared data) centred on the radio subject.
+
+4. ID_radio.fits : the radio FITS image centred on the radio subject.
+
+5. ID_radio.png : the radio image centred on the radio subject.
+
+In addition you will find a file labelled FIELD-input_cat_11JAN2014_metadata.txt . This file contains all the information on the files sent through to be placed on Radio Galaxy Zoo.  The final column in this file is the background level in the radio FITS image that was used to calculate the contours.
