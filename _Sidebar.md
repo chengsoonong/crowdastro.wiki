@@ -1,4 +1,4 @@
-There are 4 data files used by the project.
+# Data Files
 
 - ATLASDR3_cmpcat_23July2015.dat.gz
 - cdfs_11JAN2014_2x2_5x5.tgz
