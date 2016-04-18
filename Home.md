@@ -17,8 +17,9 @@ With a MongoDB server running, run mongo_load_json.sh or mongo_load_json.bat to 
   - Write observations, e.g. majority vote for current labels
   - Document label construction, and save label file
 - 1 May
-  - Use colour, and other metadata as features
-  - Understand CNN features with help from computer vision researchers
+  - Use WISE colour, and other metadata as features
+  - Use WISE for potential hosts
+  - Understand CNN features with help from computer vision researchers, follow keras tutorial architecture
   - Make a list of weaknesses of literature methods
 - 15 May
   - Make a package
