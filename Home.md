@@ -29,3 +29,5 @@ With a MongoDB server running, run mongo_load_json.sh or mongo_load_json.bat to 
 - 29 May 
   - Show something to Julie
   - Preliminary results on active learning
+
+[Questions to Julie](astro-questions)
