@@ -13,13 +13,13 @@ With a MongoDB server running, run mongo_load_json.sh or mongo_load_json.bat to 
 
 # Matthew's project plan
 - 17 April 
-  - Finish writing lit review
-  - Write observations, e.g. majority vote for current labels
-  - Document label construction, and save label file
+  - Finish writing lit review (pushed forward)
+  - Write observations, e.g. majority vote for current labels (ongoing)
+  - <s>Document label construction, and save label file</s>
 - 1 May
-  - Use WISE colour, and other metadata as features
-  - Use WISE for potential hosts
-  - Understand CNN features with help from computer vision researchers, follow keras tutorial architecture
+  - <s>Use SWIRE colour, and other metadata as features</s>
+  - <s>Use SWIRE for potential hosts</s>
+  - Understand CNN features with help from computer vision researchers, <s>follow keras tutorial architecture</s>
   - Make a list of weaknesses of literature methods
 - 15 May
   - Make a package
