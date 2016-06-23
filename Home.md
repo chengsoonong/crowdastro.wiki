@@ -1,6 +1,3 @@
-# Reading
-
-[Bandit-Based Task Assignment for Heterogeneous Crowdsourcing](http://www.ms.k.u-tokyo.ac.jp/2015/BBTA.pdf)
 
 # Data Requirements
 
